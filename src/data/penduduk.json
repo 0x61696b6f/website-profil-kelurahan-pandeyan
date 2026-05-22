@@ -1,0 +1,11 @@
+{
+  "totalPenduduk": 12290,
+  "totalKK": 4053,
+  "lakiLaki": 6022,
+  "perempuan": 6268,
+  "usia": [
+    { "label": "Kurang dari 15 Th", "jumlah": 2642 },
+    { "label": "15 Th sd 56 Th", "jumlah": 7661 },
+    { "label": "Lebih dari 56 Th", "jumlah": 1987 }
+  ]
+}

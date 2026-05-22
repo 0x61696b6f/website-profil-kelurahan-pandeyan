@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "judul": "Suasana RT 45",
+    "kategori": "Lingkungan",
+    "lokasi": "RW 08",
+    "foto": "https://i.imgur.com/GQ5Q77u.jpeg"
+  },
+  {
+    "id": 2,
+    "judul": "Pos Ronda RT 52",
+    "kategori": "Keamanan",
+    "lokasi": "RW 08",
+    "foto": "https://i.imgur.com/8dRvzqc.png"
+  },
+  { 
+    "id": 3,
+    "judul": "Sungai Gajahwong dari RT 52",
+    "kategori": "Lingkungan",
+    "lokasi": "RT 52",
+    "foto": "https://i.imgur.com/OBOF5d7.jpeg"
+  },
+  {
+    "id": 4,
+    "judul": "Mushola RT 30",
+    "kategori": "Keagamaan",
+    "lokasi": "RT 30",
+    "foto": "https://i.imgur.com/DxC4dJW.png"
+  },
+  {
+    "id": 5,
+    "judul": "PKK RT 38",
+    "kategori": "Sosial",
+    "lokasi": "RT 38",
+    "foto": "https://i.imgur.com/O74nLb1.jpeg "
+  },
+  {
+    "id": 6,
+    "judul": "Kegiatan Bimbingan Belajar RT 30",
+    "kategori": "Pendidikan",
+    "lokasi": "RT 30",
+    "foto": "https://i.imgur.com/8TM5JAl.jpeg"
+  }
+]

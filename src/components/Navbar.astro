@@ -1,0 +1,38 @@
+---
+const currentPath = Astro.url.pathname;
+
+const navItems = [
+  { href: '/', label: 'Beranda' },
+  { href: '/penduduk', label: 'Penduduk' },
+  { href: '/perangkat', label: 'Perangkat Kelurahan' },
+  { href: '/acara', label: 'Acara' },
+  { href: '/galeri', label: 'Galeri' }
+];
+---
+
+<nav class="sticky top-0 z-30 border-b border-emerald-200/80 bg-white/85 backdrop-blur-xl">
+  <div class="mx-auto flex w-[min(1100px,92vw)] items-center justify-between py-4">
+    <a href="/" class="flex items-center gap-2 text-sm font-semibold tracking-[0.2em] text-emerald-800">
+      <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-emerald-700 text-xs text-white">KP</span>
+      KELURAHAN PANDEYAN
+    </a>
+    <ul class="flex flex-wrap items-center gap-2 text-sm text-emerald-700">
+      {navItems.map((item) => {
+        const active = currentPath === item.href;
+        return (
+          <li>
+            <a
+              href={item.href}
+              class:list={[
+                'rounded-full px-4 py-2 transition',
+                active ? 'bg-emerald-700 text-white' : 'hover:bg-emerald-50 hover:text-emerald-900'
+              ]}
+            >
+              {item.label}
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</nav>

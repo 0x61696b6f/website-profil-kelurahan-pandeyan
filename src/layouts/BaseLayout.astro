@@ -1,0 +1,49 @@
+---
+import Navbar from '../components/Navbar.astro';
+import { Icon } from 'astro-icon/components';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Portal informasi profil kelurahan, data penduduk, perangkat, dan agenda warga.'
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body class="bg-emerald-50 text-emerald-900">
+    <div class="bg-grid pointer-events-none fixed inset-0 -z-10 opacity-60"></div>
+    <Navbar />
+    <main class="mx-auto w-[min(1100px,92vw)] py-12">
+      <slot />
+    </main>
+    <footer class="mx-auto mb-8 mt-10 w-[min(1100px,92vw)] border-t border-emerald-200 pt-5 text-center text-sm text-emerald-700/80">
+      <p>Dibuat oleh KKN UPNVYK AB.84.007 untuk Kelurahan Pandeyan</p>
+    </footer>
+
+    <script>
+      import { animate, inView, stagger } from 'motion';
+
+      inView('[data-animate]', (element) => {
+        animate(
+          element,
+          { opacity: [0, 1], y: [20, 0], filter: ['blur(3px)', 'blur(0px)'] },
+          { duration: 0.6, easing: 'ease-out', delay: stagger(0.05) }
+        );
+      });
+    </script>
+  </body>
+</html>

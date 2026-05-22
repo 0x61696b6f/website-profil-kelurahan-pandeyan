@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "type": "rw",
+    "nama": "RW 08",
+    "kepala": "Suryanto",
+    "children": [
+      {
+        "id": "8-1",
+        "type": "rt",
+        "nama": "RT 30",
+        "kepala": "Ahmad Hidayat"
+      },
+      {
+        "id": "8-2",
+        "type": "rt",
+        "nama": "RT 31",
+        "kepala": "Bambang Setiawan"
+      },
+      {
+        "id": "8-3",
+        "type": "rt",
+        "nama": "RT 32",
+        "kepala": "Citra Dewi"
+      },
+      {
+        "id": "8-4",
+        "type": "rt",
+        "nama": "RT 37",
+        "kepala": "Dharmono"
+      },
+      {
+        "id": "8-5",
+        "type": "rt",
+        "nama": "RT 38",
+        "kepala": "Endang Sutrisno"
+      },
+      {
+        "id": "8-6",
+        "type": "rt",
+        "nama": "RT 39",
+        "kepala": "Fajar Rahman"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "rw",
+    "nama": "RW 10",
+    "kepala": "Haji Sarjono",
+    "children": [
+      {
+        "id": "10-1",
+        "type": "rt",
+        "nama": "RT 40",
+        "kepala": "Gunawan Pratama"
+      },
+      {
+        "id": "10-2",
+        "type": "rt",
+        "nama": "RT 41",
+        "kepala": "Hermawan Joko"
+      },
+      {
+        "id": "10-3",
+        "type": "rt",
+        "nama": "RT 45",
+        "kepala": "Ika Maulida"
+      },
+      {
+        "id": "10-4",
+        "type": "rt",
+        "nama": "RT 52",
+        "kepala": "Joko Sunaryo"
+      }
+    ]
+  }
+]
